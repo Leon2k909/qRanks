@@ -1,0 +1,33 @@
+name: qRanks
+version: 1.0.0
+main: pw.vera.qranks.qRanks
+author: Vera
+description: MineHQ Style Rank System
+
+commands:
+  rank:
+    description: Open rank management GUI
+    usage: /rank [player] [rank]
+    aliases: [ranks, setrank]
+  grant:
+    description: Grant a rank to a player
+    usage: /grant <player>
+  grants:
+    description: View a player's grant history
+    usage: /grants <player>
+    aliases: [granthistory]
+  staff:
+    description: View online staff
+    usage: /staff
+    aliases: [stafflist]
+
+permissions:
+  qranks.admin:
+    description: Full rank admin access
+    default: op
+  qranks.grant:
+    description: Can grant ranks
+    default: op
+  qranks.staff:
+    description: Shows in staff list
+    default: op

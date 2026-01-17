@@ -1,0 +1,10 @@
+/var/www/vera-mc/plugin-dev/qRanks/src/main/java/pw/vera/qranks/commands/StaffCommand.java
+/var/www/vera-mc/plugin-dev/qRanks/src/main/java/pw/vera/qranks/qRanks.java
+/var/www/vera-mc/plugin-dev/qRanks/src/main/java/pw/vera/qranks/data/RankManager.java
+/var/www/vera-mc/plugin-dev/qRanks/src/main/java/pw/vera/qranks/gui/RankGUI.java
+/var/www/vera-mc/plugin-dev/qRanks/src/main/java/pw/vera/qranks/listeners/RankListener.java
+/var/www/vera-mc/plugin-dev/qRanks/src/main/java/pw/vera/qranks/data/Rank.java
+/var/www/vera-mc/plugin-dev/qRanks/src/main/java/pw/vera/qranks/commands/GrantsCommand.java
+/var/www/vera-mc/plugin-dev/qRanks/src/main/java/pw/vera/qranks/data/Grant.java
+/var/www/vera-mc/plugin-dev/qRanks/src/main/java/pw/vera/qranks/commands/GrantCommand.java
+/var/www/vera-mc/plugin-dev/qRanks/src/main/java/pw/vera/qranks/commands/RankCommand.java

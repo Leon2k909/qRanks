@@ -1,0 +1,4 @@
+# qRanks - MineHQ Style Rank System
+# All ranks are managed via GUI with /grant <player>
+
+default-rank: "Default"

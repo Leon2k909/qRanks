@@ -1,0 +1,11 @@
+pw/vera/qranks/commands/RankCommand.class
+pw/vera/qranks/data/RankManager.class
+pw/vera/qranks/commands/StaffCommand.class
+pw/vera/qranks/commands/GrantsCommand.class
+pw/vera/qranks/listeners/RankListener.class
+pw/vera/qranks/data/Grant.class
+pw/vera/qranks/data/Rank.class
+pw/vera/qranks/gui/RankGUI.class
+pw/vera/qranks/commands/GrantCommand.class
+pw/vera/qranks/data/RankManager$1.class
+pw/vera/qranks/qRanks.class
